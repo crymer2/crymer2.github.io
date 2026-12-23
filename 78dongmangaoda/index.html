@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78动漫高达模型讨论区_高达模型拼装交流_机甲模型制作攻略</title>
+<meta name="description" content="78动漫高达模型讨论区是高达模型爱好者的线上交流社区，提供机甲模型制作攻略、拼装技巧分享与新品资讯测评。">
+<meta name="keywords" content="78动漫高达模型讨论区,高达模型,机甲模型,模型拼装,模型制作攻略">
+<meta name="author" content="78动漫高达模型讨论区">
+<link rel="canonical" href="https://www.78dm-gundam.example/">
+<meta property="og:title" content="78动漫高达模型讨论区_高达模型拼装交流_机甲模型制作攻略">
+<meta property="og:description" content="高达模型爱好者的线上交流社区，拼装技巧、涂装经验与新品测评一站获取。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "78动漫高达模型讨论区",
+  "url": "https://www.78dm-gundam.example/",
+  "description": "78动漫高达模型讨论区是高达模型爱好者的线上交流社区，提供机甲模型制作攻略、拼装技巧分享与新品资讯测评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "78动漫高达模型讨论区"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.78dm-gundam.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6fed;
+    --brand-dark:#1c4fbf;
+    --brand-soft:#e8f0ff;
+    --accent:#ff8a3d;
+    --ink:#1b2534;
+    --ink-soft:#4a586e;
+    --line:#dbe3f0;
+    --bg:#f5f8fd;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,60,120,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .2vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+  h2{font-size:clamp(1.35rem,1.1rem + 1vw,2rem);}
+  h3{font-size:clamp(1.05rem,.98rem + .4vw,1.28rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;min-height:68px;}
+  .logo{
+    font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.35rem);
+    color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+  .nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap;}
+  .nav a{
+    padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  }
+  .nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+  @media (max-width:900px){
+    .nav-toggle{display:block;}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+      padding:.5rem 1rem 1rem;gap:.2rem;display:none;
+    }
+    .nav.open{display:flex;}
+    .header-inner{position:relative;}
+  }
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 400px at 15% -10%,rgba(47,111,237,.22),transparent 60%),
+      radial-gradient(900px 380px at 90% 0%,rgba(255,138,61,.18),transparent 60%),
+      linear-gradient(180deg,#eef4ff 0%,var(--bg) 100%);
+    padding:clamp(2.4rem,5vw,4.5rem) 0 clamp(2rem,4vw,3rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:center;}
+  @media (max-width:880px){.hero-grid{grid-template-columns:1fr;}}
+  .hero h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.85rem);}
+  .hero .lead{color:var(--ink-soft);font-size:clamp(1rem,.95rem + .35vw,1.15rem);}
+  .badge{
+    display:inline-block;background:#fff;border:1px solid var(--line);
+    color:var(--brand-dark);font-weight:700;font-size:.85rem;
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow);
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;
+    padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+    box-shadow:0 8px 20px rgba(47,111,237,.28);transition:.2s;
+  }
+  .btn:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+  .btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);box-shadow:none;}
+  .btn.ghost:hover{background:var(--brand-soft);}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(31,60,120,.18);
+    transform:rotate(-1.2deg);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+  .hero-stats div{line-height:1.3;}
+  .hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+  .hero-stats span{font-size:.86rem;color:var(--ink-soft);}
+
+  /* generic sections */
+  section{padding:clamp(2.2rem,4vw,3.6rem) 0;}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .section-head p{color:var(--ink-soft);margin:0;max-width:46em;}
+  .eyebrow{color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.5px;text-transform:uppercase;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#bcd0f6;box-shadow:0 16px 34px rgba(31,60,120,.14);}
+  .card h3{margin-top:.2rem;}
+  .card p{color:var(--ink-soft);margin-bottom:.6rem;}
+  .tag{
+    display:inline-block;font-size:.78rem;font-weight:700;padding:.14rem .6rem;border-radius:6px;
+    background:var(--brand-soft);color:var(--brand-dark);margin-right:.35rem;
+  }
+  .tag.alt{background:#fff1e6;color:#c4601a;}
+
+  .feature-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .feature-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+  /* toolbar */
+  .toolbar{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:1.2rem;}
+  .search{
+    flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem;
+    box-shadow:var(--shadow);
+  }
+  .search input{flex:1;border:0;outline:0;font-size:.98rem;background:transparent;color:var(--ink);}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .result-note{font-size:.88rem;color:var(--ink-soft);}
+  .empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  .card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35rem;
+    background:#f3f7ff;border:1px solid var(--line);color:var(--ink-soft);
+    border-radius:9px;padding:.34rem .7rem;font-size:.85rem;cursor:pointer;transition:.18s;font-weight:600;
+  }
+  .icon-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcd0f6;}
+  .icon-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .icon-btn.like.on{background:#ff8a3d;border-color:#ff8a3d;}
+
+  /* accordion */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);}
+  .faq-item.open .faq-a{display:block;}
+
+  /* timeline / guide */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow);}
+  .step::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;top:-14px;left:1.1rem;
+    width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-weight:800;font-size:.95rem;box-shadow:0 6px 14px rgba(47,111,237,.35);
+  }
+  .step h3{margin-top:.6rem;}
+
+  /* sidebar layout */
+  .split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.6rem;align-items:start;}
+  @media (max-width:860px){.split{grid-template-columns:1fr;}}
+  .aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);}
+  .aside-box h3{margin-top:0;}
+  .list-clean{list-style:none;padding:0;margin:0;}
+  .list-clean li{padding:.6rem 0;border-bottom:1px dashed var(--line);color:var(--ink-soft);font-size:.95rem;}
+  .list-clean li:last-child{border-bottom:0;}
+  .list-clean a{font-weight:600;}
+
+  /* highlight band */
+  .band{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+    color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+    box-shadow:0 18px 40px rgba(28,79,191,.28);
+  }
+  @media (max-width:860px){.band{grid-template-columns:1fr;}}
+  .band h2{color:#fff;}
+  .band p{color:rgba(255,255,255,.88);}
+  .band img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+  /* footer */
+  .site-footer{background:#16203a;color:#c7d2e6;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  .site-footer a{color:#9fb6e4;}
+  .site-footer a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8f9db8;
+  }
+
+  /* toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .back-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+    box-shadow:0 10px 22px rgba(47,111,237,.4);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;}
+  .back-top:hover{background:var(--brand-dark);}
+
+  .muted{color:var(--ink-soft);}
+  .center{text-align:center;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">78动漫<span>高达模型</span>讨论区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于社区</a>
+      <a href="#topics">讨论话题</a>
+      <a href="#guides">制作攻略</a>
+      <a href="#news">模型资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">机甲模型爱好者共同体</span>
+        <h1>78动漫高达模型讨论区：从素组到涂装的机甲模型交流平台</h1>
+        <p class="lead">78动漫高达模型讨论区汇聚了拼装经验、涂装心得、工具选购与新品测评，帮助每一位高达模型爱好者少走弯路、做出满意的机甲模型作品。无论你是刚拆开第一盒的素组新手，还是追求旧化与细节的精工玩家，这里都能找到同好与答案。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#topics">浏览讨论话题</a>
+          <a class="btn ghost" href="#guides">查看制作攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong><span>活跃模型玩家</span></div>
+          <div><strong>860+</strong><span>篇制作攻略</span></div>
+          <div><strong>340+</strong><span>款模型测评记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=70" alt="高达模型讨论区玩家正在拼装机甲模型的桌面场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">About</div>
+          <h2>一个专注于高达模型的高质量讨论社区</h2>
+        </div>
+        <p>我们相信，好的交流能让每一台模型变得更好。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>78动漫高达模型讨论区以中文高达模型爱好者为核心，围绕机甲模型的拼装、改造、涂装、拍摄与展示建立长期沉淀的内容体系。社区不追求喧闹的刷屏，而是鼓励玩家把自己的操作过程写清楚：剪口如何处理、水口怎样打磨、渗线与旧化用在哪些部位、喷罐与喷笔分别适合什么场合。</p>
+          <p>讨论区按系列与工艺分区，常见的话题包括机动战士高达系列模型的评测对比、MG 与 RG 比例在细节上的取舍、HG 小比例模型的快速素组流程、以及各类水贴、贴纸与保护漆的实操经验。每一条经验都尽量配上过程说明，让后来者能够复现。</p>
+          <p>除此之外，我们也重视模型拍摄与展示。灯光布置、背景选择、镜头距离都会影响一台机甲模型的观感，讨论区里不少玩家会分享自己从桌面台灯到小型柔光箱的升级路径，帮助大家把手里的高达模型拍得更有质感。</p>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="高达模型爱好者的工作台上摆放着剪钳、打磨棒和喷罐等模型工具" loading="lazy">
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <span class="tag">新手友好</span>
+          <h3>从素组入门不踩坑</h3>
+          <p>提供剪钳选择、板件处理、拼装顺序的完整流程说明，帮助第一次接触高达模型的朋友顺利做出第一台作品。</p>
+        </article>
+        <article class="card">
+          <span class="tag alt">进阶工艺</span>
+          <h3>涂装与旧化经验</h3>
+          <p>涵盖喷罐上色、喷笔渐变、渗线、干扫与旧化的实操讨论，围绕机甲模型的装甲质感展开长期交流。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容沉淀</span>
+          <h3>测评与资料索引</h3>
+          <p>整理各系列模型的板件质量、分色程度、关节可动与组装难度，为选购与制作提供可参考的记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with search/filter -->
+  <section id="topics" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Topics</div>
+          <h2>热门讨论话题：高达模型玩家正在聊什么</h2>
+        </div>
+        <p>使用搜索与标签筛选，快速定位你关心的机甲模型话题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label for="topicSearch" class="muted" style="position:absolute;left:-9999px;">搜索讨论话题</label>
+          <input id="topicSearch" type="search" placeholder="输入关键词，例如 涂装、MG、旧化、水贴…" autocomplete="off">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="素组">素组</button>
+        <button class="chip" data-filter="涂装">涂装</button>
+        <button class="chip" data-filter="改造">改造</button>
+        <button class="chip" data-filter="测评">测评</button>
+        <button class="chip" data-filter="拍摄">拍摄</button>
+      </div>
+      <p class="result-note" id="resultNote">共显示 6 个话题。</p>
+
+      <div class="grid-3" id="topicList">
+        <article class="card topic-card" data-tag="素组">
+          <span class="tag">素组</span>
+          <h3>HG 小比例高达模型的快速素组流程</h3>
+          <p>小比例机甲模型的分色已经相当出色，讨论区总结了一套从板件检查到假组、再到最终拼装的标准化流程，让素组也能干净利落。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="38">👍 赞 <span>38</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="涂装">
+          <span class="tag alt">涂装</span>
+          <h3>喷罐上色的环境与手法讨论</h3>
+          <p>喷罐是许多玩家接触高达模型涂装的第一步。这里集中了温湿度控制、喷距选择与分件夹持的实操经验，帮助减少流挂与颗粒。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="52">👍 赞 <span>52</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="改造">
+          <span class="tag">改造</span>
+          <h3>关节可动与比例调整的改造记录</h3>
+          <p>不少玩家会为机甲模型增加细节涂装或改动手部结构，讨论区整理了常用改造件搭配方式，以及改造后如何恢复原有可动性。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="27">👍 赞 <span>27</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="测评">
+          <span class="tag alt">测评</span>
+          <h3>MG 与 RG 系列模型的对比测评</h3>
+          <p>从分件复杂度、内构细节、贴纸数量到组装耗时，MG 与 RG 各有取向。社区以实物记录的方式给出横向对比，便于按需求选购。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="64">👍 赞 <span>64</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="拍摄">
+          <span class="tag">拍摄</span>
+          <h3>用台灯与柔光纸拍好机甲模型</h3>
+          <p>不需要昂贵设备，掌握主光方向、背景留白与低角度机位，就能让高达模型的装甲线条与金属质感在照片中更清晰。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="41">👍 赞 <span>41</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="素组">
+          <span class="tag alt">素组</span>
+          <h3>水口处理与打磨顺序的经验汇总</h3>
+          <p>水口是影响素组观感的关键。讨论区整理了从剪钳二刀流到砂纸目数递进的常见做法，以及哪些部位可以省略打磨。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-like="33">👍 赞 <span>33</span></button>
+            <button class="icon-btn fav">⭐ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的话题，试试其他关键词，或切换到「全部」查看。</div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Guides</div>
+          <h2>高达模型制作攻略：四步做出整洁的机甲模型</h2>
+        </div>
+        <p>按顺序推进，每一步都为后一步打基础。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>板件检查与工具准备</h3>
+          <p>拆盒后先核对板件编号，准备剪钳、笔刀、打磨棒与渗线笔。工具不必一次到位，但剪钳的锋利度直接决定水口质量。</p>
+        </article>
+        <article class="step">
+          <h3>假组与试装</h3>
+          <p>在正式胶合前先做假组，确认关节松紧与零件咬合。高达模型的可动性常在假组阶段定型，此时调整最容易。</p>
+        </article>
+        <article class="step">
+          <h3>涂装与渗线</h3>
+          <p>分件涂装可避免色差与遮盖难题。渗线使用稀释后的珐琅漆或专用渗线液，沿装甲缝隙引导，再用擦拭棉清理溢出。</p>
+        </article>
+        <article class="step">
+          <h3>保护漆与展示</h3>
+          <p>完成水贴与细节后喷涂保护漆，统一漆面光泽。最后用合适的灯光与背景拍摄，记录这台机甲模型的完成状态。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:1.8rem;">
+        <div>
+          <h3>工具选购的实用建议</h3>
+          <p>很多刚进入高达模型讨论区的新手会一次性购买大量工具，结果不少闲置。更稳妥的做法是先围绕素组配置必需品：一把好用的单刃剪钳、一支笔刀、若干目数的打磨棒与一张切割垫，这四样足以支撑大部分拼装场景。</p>
+          <p>当开始尝试涂装后，再补充喷罐或喷笔系统、遮盖带、保护漆与调色皿。讨论区里普遍的经验是：与其频繁更换喷笔，不如把时间花在练习喷涂距离与走枪速度上，机甲模型的均匀漆面更多来自手感而非设备价格。</p>
+          <p>另外，收纳与拍摄同样值得投入。分格收纳盒能减少零件丢失，整洁的桌面让拼装过程更从容；一台基础相机或手机配合柔光纸，就足以呈现高达模型的层次与细节。</p>
+        </div>
+        <aside class="aside-box">
+          <h3>攻略速查</h3>
+          <ul class="list-clean">
+            <li><a href="#topics">素组：二刀流与打磨顺序</a></li>
+            <li><a href="#topics">涂装：喷罐与分件上色</a></li>
+            <li><a href="#topics">改造：关节与比例调整</a></li>
+            <li><a href="#topics">测评：MG 与 RG 对比</a></li>
+            <li><a href="#topics">拍摄：灯光与背景布置</a></li>
+          </ul>
+          <p class="muted" style="font-size:.88rem;margin-top:.8rem;">以上内容均由讨论区玩家整理，持续更新中。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">News</div>
+          <h2>模型资讯与新品动态</h2>
+        </div>
+        <p>圈子里的新鲜事，在这里汇总。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">新品</span>
+          <h3>年末机甲模型新品集中公布</h3>
+          <p>多款高达模型系列新品在年末陆续公布，讨论区已开启板件与分色情况的持续跟踪帖，玩家可在帖内查看首批实物记录。</p>
+        </article>
+        <article class="card">
+          <span class="tag alt">活动</span>
+          <h3>社区主题拼装活动开启</h3>
+          <p>围绕“装甲质感”的线上拼装活动正在进行，参与者上传制作过程与成品照片，讨论区会整理优秀案例供大家参考。</p>
+        </article>
+        <article class="card">
+          <span class="tag">经验</span>
+          <h3>冬季涂装注意事项提醒</h3>
+          <p>气温下降会影响喷罐漆面的干燥速度与雾化效果，多位玩家分享了室内保温、分件薄喷的应对做法，供近期制作参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND / JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>加入 78动漫高达模型讨论区</h2>
+          <p>无论你手上是刚开盒的素组，还是已经完成细节的成品机甲模型，都欢迎把过程与心得分享出来。一个具体的操作步骤，往往比十句评价更有价值。</p>
+          <p>注册后可参与话题讨论、收藏攻略、为优质内容点赞，并在个人主页整理自己的机甲模型制作记录。我们期待与你一起，把高达模型讨论区做得更有内容。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#topics">先逛逛话题</a>
+            <a class="btn ghost" href="#guides">阅读制作攻略</a>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=70" alt="完成涂装的高达模型在灯光下展示装甲细节" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>常见问答</h2>
+        </div>
+        <p>新手最常问到的高达模型问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一台高达模型应该从哪个系列开始？<span class="sign">+</span></button>
+          <div class="faq-a"><p>多数玩家会建议从分色较完整、组装压力小的小比例模型入手。先体验剪口处理与假组流程，再逐步过渡到内构更丰富的系列，这样更容易建立信心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">素组一定要打磨水口吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不一定全部打磨，但外露的装甲边缘与正面部位建议处理。使用笔刀修整后用高目数打磨棒轻抛，可以让素组的高达模型观感更干净。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">喷罐涂装在室内可以做吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>喷罐会产生漆雾与气味，建议在通风良好的阳台或专用操作空间进行，并保持一定温湿度。分件薄喷、多次覆盖通常比一次厚喷更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">渗线和旧化哪个更适合新手？<span class="sign">+</span></button>
+          <div class="faq-a"><p>渗线相对好控制，只要沿缝隙引导并及时擦拭溢出即可。旧化对漆面与手法的要求更高，建议先熟悉渗线与水贴，再尝试干扫等旧化方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在讨论区提问需要注意什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>把模型系列、比例、已尝试的步骤与遇到的问题写清楚，并附上照片，更容易得到有针对性的回复。描述越具体，交流效率越高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>78动漫高达模型讨论区</h3>
+        <p>面向高达模型爱好者的机甲模型交流平台，专注拼装技巧、涂装经验与新品测评的长期沉淀。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul class="list-clean">
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#topics">讨论话题</a></li>
+          <li><a href="#guides">制作攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul class="list-clean">
+          <li>高达模型素组</li>
+          <li>机甲模型涂装</li>
+          <li>MG 与 RG 测评</li>
+          <li>模型水口处理</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与分享</h3>
+        <p>欢迎同好投稿制作记录与模型测评，一起丰富高达模型讨论区的内容。</p>
+        <button class="icon-btn" id="copyLink" style="background:#22325a;color:#c7d2e6;border-color:#2f4472;">🔗 复制本页链接</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78动漫高达模型讨论区 · 机甲模型爱好者交流平台</span>
+      <span>内容为社区玩家经验整理，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('topicSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || (tag === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var visible = matchTag && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = '共显示 ' + shown + ' 个话题。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.icon-btn.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-like'), 10);
+      var newVal = n + 1;
+      likeBtn.setAttribute('data-like', newVal);
+      numEl.textContent = newVal;
+      likeBtn.classList.add('on');
+      showToast('已为这个话题点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.icon-btn.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.innerHTML = on ? '★ 已收藏' : '⭐ 收藏';
+      showToast(on ? '已加入收藏，可在个人主页查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.sign').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
