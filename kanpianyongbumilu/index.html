@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看片永不迷路_找片指南与片单_看片永不迷路官网</title>
+<meta name="description" content="看片永不迷路是专注影视观看导航与片单推荐的中文站点，提供找片方法、片单精选、观看避坑与更新速览，帮你快速找到想看的影片。">
+<meta name="keywords" content="看片永不迷路,找片指南,片单推荐,影视导航">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.kanpian-yongbumilu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "看片永不迷路",
+      "alternateName": "看片永不迷路官网",
+      "url": "https://www.kanpian-yongbumilu.example/",
+      "description": "专注影视观看导航与片单推荐的中文站点，帮助观众高效找片、理性选片。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "看片永不迷路",
+      "url": "https://www.kanpian-yongbumilu.example/",
+      "logo": "https://www.kanpian-yongbumilu.example/logo.png",
+      "foundingDate": "2019-05-18",
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "看片永不迷路主要提供什么内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "看片永不迷路提供找片指南、主题片单、观看避坑提示与每周更新速览，帮助观众用更少的时间找到想看的作品。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新手如何快速使用看片永不迷路？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先通过分类标签筛选片单，再查看每张片单的分级与时长提示，确认后收藏喜欢的条目，形成自己的待看清单。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "片单内容多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主题片单每周整理一次，热门片单会根据观众反馈与播出动态随时补充调整。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --brand-3:#5aa9c0;
+    --ink:#16222f;
+    --ink-2:#3c4c5c;
+    --muted:#6b7c8c;
+    --line:#dbe4ec;
+    --bg:#f3f7fa;
+    --surface:#ffffff;
+    --surface-2:#e9f1f6;
+    --accent:#e2703a;
+    --accent-soft:#fbe6da;
+    --ok:#1f7a5c;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(22,34,47,.10);
+    --shadow-sm:0 3px 10px rgba(22,34,47,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--brand-3);color:#fff}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* 顶部条 */
+  .topbar{
+    background:linear-gradient(90deg,var(--brand),var(--brand-2));
+    color:#e6f3f8;
+    font-size:.85rem;
+  }
+  .topbar .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.5rem 0;flex-wrap:wrap}
+  .topbar strong{color:#fff;letter-spacing:.04em}
+
+  /* 头部 */
+  .header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header .wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand);display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+  }
+  .logo .mark{
+    width:2.2rem;height:2.2rem;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+    box-shadow:var(--shadow-sm);
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:var(--surface-2);border:1px solid var(--line);color:var(--brand);
+    border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+  }
+  .nav-toggle:hover{background:#dfeaf2}
+  .nav{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;align-items:center}
+  .nav a{
+    padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand);text-decoration:none}
+  .nav a.active{background:var(--brand);color:#fff}
+  .search{
+    display:flex;align-items:center;gap:.4rem;background:var(--surface-2);
+    border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem .28rem .9rem;min-width:12rem;
+  }
+  .search input{
+    border:0;background:transparent;font-size:.9rem;color:var(--ink);width:100%;padding:.25rem 0;outline:none;
+  }
+  .search button{
+    border:0;background:var(--brand-2);color:#fff;border-radius:999px;
+    padding:.34rem .85rem;font-size:.82rem;cursor:pointer;font-weight:600;white-space:nowrap;
+  }
+  .search button:hover{background:var(--brand)}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#f2f9fc;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(20,38,58,.94),rgba(28,70,96,.86)),
+      radial-gradient(120% 120% at 80% 10%,#3f7f9c 0%,#1b3busy 60%,#152b41 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(700px 320px at 85% 20%,rgba(90,169,192,.35),transparent 70%),
+      radial-gradient(500px 260px at 10% 90%,rgba(226,112,58,.22),transparent 70%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:1;padding:clamp(2.6rem,7vw,4.6rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{
+    font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:#ffd7a8}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:#d6e7f0;margin:0 0 1.6rem;max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.35rem;
+    font-weight:700;font-size:.96rem;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,112,58,.32)}
+  .btn-primary:hover{background:#cf5f2b;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:33rem;
+  }
+  .hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .6rem;text-align:center}
+  .hero-stats b{display:block;font-size:1.35rem;color:#ffe4c6;line-height:1.2}
+  .hero-stats span{font-size:.8rem;color:#cfe2ec}
+  .hero-card{
+    background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.2rem;box-shadow:0 18px 40px rgba(6,18,30,.35);
+  }
+  .hero-card h2{font-size:1rem;margin:0 0 .7rem;color:var(--brand)}
+  .hero-card ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
+  .hero-card li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2);align-items:flex-start}
+  .hero-card li i{
+    flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:grid;place-items:center;font-style:normal;font-weight:700;font-size:.78rem;margin-top:.15rem;
+  }
+  .hero-card figure{margin:0 0 .9rem;border-radius:12px;overflow:hidden}
+  .hero-card figcaption{font-size:.78rem;color:var(--muted);margin-top:.4rem}
+
+  /* 通用 section */
+  section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+  .sec-head{max-width:52rem;margin-bottom:1.9rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand-2);
+    background:var(--surface-2);border-radius:999px;padding:.22rem .8rem;margin-bottom:.75rem;
+  }
+  h2.sec-title{font-size:clamp(1.45rem,3.2vw,2rem);margin:0 0 .7rem;line-height:1.35;color:var(--ink)}
+  .sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+  h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.3rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow-sm);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8e4}
+  .card .tag{font-size:.75rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+  .card h3{margin:.35rem 0 .55rem}
+  .card p{margin:0;color:var(--ink-2);font-size:.93rem}
+  .card .meta{margin-top:auto;padding-top:.9rem;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+    border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-note{font-size:.84rem;color:var(--muted);margin-bottom:1rem;min-height:1.4em}
+
+  /* 播放提示列表 */
+  .pick-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+  .pick{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:flex-start;
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+    box-shadow:var(--shadow-sm);transition:box-shadow .2s,border-color .2s;
+  }
+  .pick:hover{box-shadow:var(--shadow);border-color:#c6d8e4}
+  .pick .idx{
+    width:2.3rem;height:2.3rem;border-radius:10px;background:var(--surface-2);color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  }
+  .pick h3{font-size:1rem;margin:0 0 .3rem}
+  .pick p{margin:0;font-size:.9rem;color:var(--ink-2)}
+  .pick .acts{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:flex-end}
+  .mini{
+    border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+    border-radius:999px;padding:.32rem .78rem;font-size:.8rem;cursor:pointer;font-weight:600;
+    transition:all .18s;white-space:nowrap;
+  }
+  .mini:hover{border-color:var(--brand-3);color:var(--brand)}
+  .mini.liked{background:var(--accent-soft);border-color:#efc0a4;color:#b4521f}
+  .mini.saved{background:#e3f2ec;border-color:#a9d9c7;color:var(--ok)}
+
+  /* 文章/解析块 */
+  .article{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow-sm);
+  }
+  .article p{margin:0 0 1rem;color:var(--ink-2)}
+  .article p:last-child{margin-bottom:0}
+  .article h3{margin:1.4rem 0 .6rem}
+  .article h3:first-child{margin-top:0}
+  .quote{
+    border-left:4px solid var(--brand-3);background:var(--surface-2);border-radius:0 12px 12px 0;
+    padding:.9rem 1.1rem;color:var(--brand);font-weight:600;margin:1.2rem 0;
+  }
+  .two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+  .two-col figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+  .two-col figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+  .timeline li{
+    display:grid;grid-template-columns:5.6rem 1fr;gap:1rem;background:var(--surface);
+    border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow-sm);
+  }
+  .timeline time{font-weight:800;color:var(--brand-2);font-size:.86rem}
+  .timeline p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  .faq-item{
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;
+    font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--surface-2)}
+  .faq-q .sign{flex:0 0 auto;color:var(--brand-2);font-weight:800;font-size:1.1rem;line-height:1;transition:transform .2s}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg)}
+  .faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.92rem;display:none}
+  .faq-item.open .faq-a{display:block}
+
+  /* CTA 条 */
+  .cta{
+    background:linear-gradient(120deg,var(--brand),var(--brand-2));
+    color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .cta h2{font-size:clamp(1.3rem,2.8vw,1.75rem);margin:0 0 .6rem}
+  .cta p{margin:0;color:#d7e9f1;font-size:.95rem;max-width:44em}
+
+  /* 页脚 */
+  footer{background:#132334;color:#b9cddb;padding:2.6rem 0 1.4rem;margin-top:2rem}
+  footer .fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+  footer a{color:#b9cddb;font-size:.9rem}
+  footer a:hover{color:#fff}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+  .fbrand p{font-size:.9rem;line-height:1.7;margin:.6rem 0 0}
+  .fbottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea6b8;
+  }
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);
+    transition:opacity .25s,transform .25s,visibility .25s;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  #toTop:hover{background:var(--brand-2)}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+    background:#132334;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:90;opacity:0;visibility:hidden;transition:all .25s;
+    box-shadow:var(--shadow);max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;z-index:100;background:rgba(13,26,38,.6);display:grid;place-items:center;
+    padding:1.2rem;opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s;
+  }
+  .modal.show{opacity:1;visibility:visible}
+  .modal-box{
+    background:var(--surface);border-radius:18px;padding:1.6rem;max-width:32rem;width:100%;
+    box-shadow:0 24px 60px rgba(6,18,30,.4);max-height:86vh;overflow:auto;
+  }
+  .modal-box h3{margin-top:0}
+  .modal-box p{color:var(--ink-2);font-size:.93rem}
+  .modal-close{
+    float:right;border:0;background:var(--surface-2);color:var(--brand);border-radius:10px;
+    width:2.1rem;height:2.1rem;cursor:pointer;font-weight:800;line-height:1;
+  }
+  .modal-close:hover{background:#dfeaf2}
+  .author{display:grid;gap:.7rem;font-size:.93rem;color:var(--ink-2)}
+  .author b{color:var(--ink)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    footer .fgrid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    .nav{
+      display:none;flex-direction:column;align-items:stretch;width:100%;
+      margin-left:0;padding:.6rem 0 0;gap:.2rem;border-top:1px solid var(--line);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.6rem .9rem;border-radius:10px}
+    .header .wrap{flex-wrap:wrap}
+    .search{width:100%;min-width:0}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .two-col{grid-template-columns:1fr}
+    .pick{grid-template-columns:auto 1fr}
+    .pick .acts{grid-column:1/-1;justify-content:flex-start;padding-left:3.3rem}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+    .timeline li{grid-template-columns:1fr;gap:.35rem}
+    footer .fgrid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .hero-stats b{font-size:1.1rem}
+    .btn{padding:.62rem 1.05rem;font-size:.9rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>看片永不迷路</strong> · 每周三更新主题片单与找片指南</span>
+    <span>本期更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="看片永不迷路 首页">
+      <span class="mark" aria-hidden="true">看片</span>
+      看片永不迷路
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#guide" class="active">找片指南</a>
+      <a href="#lists">主题片单</a>
+      <a href="#method">观看法则</a>
+      <a href="#weekly">本周更新</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search" role="search" id="searchForm" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索片单关键词…" aria-label="搜索片单关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>看片永不迷路<br><em>从「想看」到「找到」的一站式找片指南</em></h1>
+        <p class="lead">想看的片子太多、时间却太少，是很多观众共同的困扰。看片永不迷路把找片这件事拆成可执行的步骤：先定情绪与场景，再按片单筛选，最后核对时长、分级与观看提示。少走弯路，把时间留给真正值得看的故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lists">浏览主题片单 →</a>
+          <a class="btn btn-ghost" href="#guide">先学找片方法</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据">
+          <div><b>368</b><span>精选片单</span></div>
+          <div><b>52</b><span>每周更新</span></div>
+          <div><b>1.9万</b><span>观众收藏</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日快速推荐">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=760&q=70" alt="影院座椅与银幕光影，象征看片永不迷路的选片场景" loading="lazy" width="760" height="470">
+          <figcaption>今日快速推荐：按情绪选片，比按评分选片更容易选到对味的那一部。</figcaption>
+        </figure>
+        <h2>三步完成一次找片</h2>
+        <ul>
+          <li><i>1</i><span>先确定当下场景：独看、聚会、通勤，还是周末长片时间。</span></li>
+          <li><i>2</i><span>用片单标签粗筛，控制候选数量在 3～5 部之间。</span></li>
+          <li><i>3</i><span>核对时长、分级与观看提示，再决定今晚看哪部。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 找片指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">找片指南</span>
+        <h2 class="sec-title" id="guide-title">为什么「看片永不迷路」比多找几部更重要</h2>
+        <p>选择过多带来的不是自由，而是决策疲劳。真正的省时不是更快地滑完推荐流，而是用一套稳定的方法，把候选范围压到能立刻做决定的程度。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">情绪先行</span>
+          <h3>先定情绪，再谈类型</h3>
+          <p>很多观众搜片时其实说不清类型，却清楚自己想被怎样的情绪接住：想放松、想被治愈、想被震撼，或者只想安安静静地看完一部。先锁定情绪，再去匹配类型与片长，命中率往往远高于按评分排序。</p>
+          <div class="meta"><span>阅读约 2 分钟</span><span>找片方法</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">时间预算</span>
+          <h3>按剩余时间倒推算片长</h3>
+          <p>工作日晚上的碎片时间更适合 40～90 分钟的短剧集与短片集；周末整块时间再预留给两小时以上的长篇。看片永不迷路建议把「片长」当作第一道筛子，能显著减少中途放弃的尴尬。</p>
+          <div class="meta"><span>阅读约 3 分钟</span><span>观看法则</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">同伴共识</span>
+          <h3>多人共看要留出讨论点</h3>
+          <p>家庭或朋友共看时，除了内容是否合适，还要考虑看完有没有可聊的话题。带有明确转折、开放式结尾或现实议题的作品，更容易在结束后延续讨论，让观影变成一次完整的社交体验。</p>
+          <div class="meta"><span>阅读约 2 分钟</span><span>场景推荐</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">分级核对</span>
+          <h3>内容提示先于一切推荐</h3>
+          <p>无论片单多精彩，观看前的分级与内容提示都应当被看见。看片永不迷路在每张片单里都标注了大致的适龄范围与可能引起不适的元素，方便家长和敏感人群提前判断，避免兴冲冲点开又扫兴退出。</p>
+          <div class="meta"><span>阅读约 2 分钟</span><span>观看避坑</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">来源可信</span>
+          <h3>看正规渠道与清晰版本</h3>
+          <p>清晰的画质、完整的字幕与正常的时间轴，是一部片子能否被好好看完的基础。优先选择公开合法的播出渠道，确认字幕语言与配音版本，既保护自己的观看体验，也尊重创作者的劳动成果。</p>
+          <div class="meta"><span>阅读约 2 分钟</span><span>观看避坑</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">记录复盘</span>
+          <h3>收藏与打分让偏好变清晰</h3>
+          <p>看过的作品随手收藏、简单打分，几个月后回看就能发现自己真正的口味边界。这份个人档案比任何热门榜单都可靠，也是下一次找片永不迷路的底气所在。</p>
+          <div class="meta"><span>阅读约 2 分钟</span><span>长期习惯</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题片单 + 筛选 -->
+  <section id="lists" aria-labelledby="lists-title" style="background:var(--surface)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">主题片单</span>
+        <h2 class="sec-title" id="lists-title">按标签筛选，三步缩小到今晚该看的那一部</h2>
+        <p>点击标签即时过滤，也可以在上方搜索框输入关键词。所有片单均为编辑人工整理，标注了场景、片长与适合人群，看完记得收藏。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部片单</button>
+        <button class="chip" data-filter="放松" aria-pressed="false">放松解压</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈日常</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭共看</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪实观察</button>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="listGrid">
+        <article class="card" data-tags="放松 治愈">
+          <span class="tag">放松解压 · 治愈日常</span>
+          <h3>雨天窗口的轻喜剧清单</h3>
+          <p>适合下雨天、心情一般但不想消耗太多情绪能量的时刻。整体节奏轻快、对白密集，情节冲突温和，看完不会有压在心口的沉重感。多数作品在 90 分钟内结束，适合当作工作日晚间的收尾。</p>
+          <div class="meta"><span>12 部 · 平均 88 分钟</span><span>适合独看</span></div>
+        </article>
+        <article class="card" data-tags="悬疑">
+          <span class="tag">悬疑推理</span>
+          <h3>一条线索撑起全片的密室推理</h3>
+          <p>偏爱严密逻辑的观众可以优先看这一组。它们大多把故事限定在封闭空间，靠信息差与时间线交错推进，二刷时能发现大量第一次忽略的伏笔。建议准备纸笔记录人物关系，体验会更好。</p>
+          <div class="meta"><span>9 部 · 平均 115 分钟</span><span>适合专注观看</span></div>
+        </article>
+        <article class="card" data-tags="家庭">
+          <span class="tag">家庭共看</span>
+          <h3>一家三代都能坐得住的周末片单</h3>
+          <p>选片难点从来不是好不好看，而是谁看都不过分。这组片单避开了过度刺激的暴力与惊悚元素，语言干净、价值观平稳，同时保留足够的情节张力，老人孩子都不容易中途走神。</p>
+          <div class="meta"><span>14 部 · 分级友好</span><span>适合家庭</span></div>
+        </article>
+        <article class="card" data-tags="纪录">
+          <span class="tag">纪实观察</span>
+          <h3>用镜头记录普通人的一年</h3>
+          <p>纪录片最大的好处是提供另一种生活的样本。这一组以长周期跟拍为主，不刻意制造戏剧冲突，把注意力放在日常细节与时间流逝上。适合晚上放松心情后观看，也适合作为写作与创作的素材来源。</p>
+          <div class="meta"><span>7 部 · 更新中</span><span>适合慢节奏</span></div>
+        </article>
+        <article class="card" data-tags="治愈">
+          <span class="tag">治愈日常</span>
+          <h3>下班后二十分钟就能看完的日常系</h3>
+          <p>字数不多、情节很淡，却在细小动作和语气里藏住情绪。这类短片与短剧集非常适合通勤、午休或睡前一集，看完不需要整理太多信息，只留下一点被安慰过的松弛感。</p>
+          <div class="meta"><span>16 集 · 单集 22 分钟</span><span>适合碎片时间</span></div>
+        </article>
+        <article class="card" data-tags="放松 悬疑">
+          <span class="tag">放松解压 · 悬疑推理</span>
+          <h3>不烧脑的轻悬疑通勤片单</h3>
+          <p>有悬念但不至于让大脑过载，适合地铁上戴着耳机慢慢跟。案件结构清晰、人物不多，即使中途被打断也能很快接上线索，是碎片时间与推理偏好之间的折中方案。</p>
+          <div class="meta"><span>11 部 · 单集 35 分钟</span><span>适合通勤</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看法则 / 互动条目 -->
+  <section id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看法则</span>
+        <h2 class="sec-title" id="method-title">六条被验证过的找片习惯，让看片永不迷路</h2>
+        <p>下面这些条目都来自长期观看者的经验总结。可以点赞、收藏，也可以点开作者信息查看整理者背景，把适合自己的那几条固定下来。</p>
+      </div>
+      <ul class="pick-list" id="pickList">
+        <li class="pick">
+          <span class="idx">01</span>
+          <div>
+            <h3>候选清单永远不超过五部</h3>
+            <p>筛选阶段可以放宽，决定阶段必须收紧。把候选压到五部以内，挑选会变成一件轻松的事情，而不是又一次漫长的滑动。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="86">👍 <span>86</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="林观" data-role="片单编辑 · 入行 8 年" data-note="长期整理悬疑与纪实类片单，主张把片长与情绪放在评分之前考虑。">作者</button>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="idx">02</span>
+          <div>
+            <h3>先看前十五分钟，再决定要不要继续</h3>
+            <p>开头十五分钟通常会交代时代背景、人物关系与影像风格。若这段时间里找不到继续看下去的理由，礼貌地退出并不算浪费。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="64">👍 <span>64</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="周行之" data-role="观看法则撰稿 · 影评人" data-note="关注叙事结构与镜头语言，习惯用「前十五分钟法则」判断作品的完成度。">作者</button>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="idx">03</span>
+          <div>
+            <h3>把字幕语言与配音版本一起确认</h3>
+            <p>同一部作品在不同版本下，人物语气与笑点节奏会有明显差别。提前确认语言选项，能避免看了半小时才发现不是自己想要的那一版。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="52">👍 <span>52</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="顾清" data-role="观看避坑编辑" data-note="专注整理版本与分级提示，帮助观众在开播前把基础信息确认清楚。">作者</button>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="idx">04</span>
+          <div>
+            <h3>为长篇剧集设定固定的每周节奏</h3>
+            <p>长篇最容易在中段放弃。给自己设定每周固定两集，把追剧变成一件有节奏的小事，反而更容易完整看完一个故事。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="47">👍 <span>47</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="苏见" data-role="追剧节奏顾问" data-note="研究观众观看习惯，擅长用时间管理的方法解决「看了几集就弃」的问题。">作者</button>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="idx">05</span>
+          <div>
+            <h3>看完立刻记一句感受</h3>
+            <p>不需要长篇影评，一句话就够：哪里被打动了，哪里出戏了。积累半年之后，你会发现自己的偏好比想象中清晰得多。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="39">👍 <span>39</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="何满" data-role="观众档案编辑" data-note="倡导用轻量记录建立个人观影档案，让每一次找片都更有依据。">作者</button>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="idx">06</span>
+          <div>
+            <h3>把失望的作品也写进清单</h3>
+            <p>踩过雷才知道雷在哪。记录下哪些设定让你失去耐心，下次筛选时就能直接排除同类，这同样是看片永不迷路的一部分。</p>
+          </div>
+          <div class="acts">
+            <button class="mini like" data-like-count="31">👍 <span>31</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            <button class="mini author-btn" data-author="陈叙" data-role="深度解说作者" data-note="喜欢从失败的作品里总结规律，认为负面经验同样值得被记录和复用。">作者</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 长文解析 -->
+  <section aria-labelledby="deep-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">深度解析</span>
+        <h2 class="sec-title" id="deep-title">从「看什么」到「怎么看」：一次完整选片流程拆解</h2>
+        <p>把找片当成一个小型项目来管理，是许多资深观众的共同经验。下面按时间顺序，拆解一次完整选片里真正影响结果的几个环节。</p>
+      </div>
+      <div class="two-col">
+        <div class="article">
+          <h3>第一步：把模糊的欲望翻译成条件</h3>
+          <p>「想看点什么」是大多数人打开片单时的状态，这句话本身无法执行。有效的做法是把它改写成四到五个可判断的条件：可用时间、观看场景、情绪需求、内容底线、同伴情况。条件一旦明确，后面的筛选就只是照表对照。</p>
+          <p>例如周五晚上九点、独自一人、希望轻松但不太无脑、时长九十分钟以内、不希望出现过度血腥画面——这组条件已经足以把几百部候选压缩到十几部，剩下的只需要在这些里面挑一部顺眼的。</p>
+          <h3>第二步：优先看信息完整度，而不是热度</h3>
+          <p>热度反映的是讨论声量，不一定匹配你此刻的需求。信息完整度则包含片长、分级、语言版本、结局基调这些直接影响观看体验的要素。看片永不迷路把信息完整度作为片单排序的主要依据，就是为了让你在决策时少猜一次。</p>
+          <div class="quote">一个能把条件说清楚的人，几乎不会在片单里迷路；他会迷路的阶段，通常发生在条件还没想清楚的时候。</div>
+          <h3>第三步：给决策设一个截止时间</h3>
+          <p>选片最容易失控的地方，是反复比较。给自己设一个明确的上限——比如十分钟内必须定下来——可以避免把看片的好心情消耗在挑选本身。哪怕选中的不是最优解，也比迟迟不开始更值得。</p>
+          <h3>第四步：看完之后的轻量反馈</h3>
+          <p>完成观看后记下一个关键词，或者给片单点一次收藏，这些微小的动作会逐渐沉淀成个人数据库。下一次找片时，你不是从空白开始，而是站在自己的经验之上，这正是看片永不迷路能长期奏效的根本原因。</p>
+          <h3>第五步：定期清理待看清单</h3>
+          <p>待看越堆越多，压力也会随之增加。每隔一段时间清理掉那些已经不再感兴趣的条目，让清单保持精简，重新打开时才会有真正的期待感，而不是负担感。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="观众在屏幕前专注观看影片，对应看片永不迷路选片流程拆解场景" loading="lazy" width="900" height="600">
+          <figcaption>把选片拆成步骤之后，观看前的犹豫时间往往能缩短一半以上。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 本周更新 -->
+  <section id="weekly" aria-labelledby="weekly-title" style="background:var(--surface)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">本周更新</span>
+        <h2 class="sec-title" id="weekly-title">2026 年 12 月第 1 周：片单更新与观看提示</h2>
+        <p>每周三固定整理一次，记录新增片单、调整说明与值得留意的观看提示，方便你在最短时间里掌握变化。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-01">12-01</time>
+          <div>
+            <h3>冬季治愈片单完成首轮补充</h3>
+            <p>新增八部冷色调日常作品，替换掉三部时效性较强的旧条目。新片单整体单集时长控制在二十五分钟以内，适合睡前观看。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12-02</time>
+          <div>
+            <h3>悬疑推理片单补齐内容提示</h3>
+            <p>为全部九部作品标注了可能引起不适的桥段大致位置，家长与敏感人群可以提前判断。分级说明统一改为更直观的表述方式。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-03">12-03</time>
+          <div>
+            <h3>新增「通勤轻悬疑」专题</h3>
+            <p>面向碎片时间观众上线十一部轻量推理作品，单集三十五分钟上下，情节闭环清晰，被打断后也容易重新进入状态。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-03">12-03</time>
+          <div>
+            <h3>家庭共看片单分级复核完成</h3>
+            <p>对十四部作品进行了逐条复核，确认语言与画面均适合三代同堂观看，并补充了每部作品的讨论话题建议。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-04">12-04</time>
+          <div>
+            <h3>即将上线：年末长片观看计划</h3>
+            <p>面向假期整块时间的长篇推荐正在整理中，将按时长分档并附带中场休息建议，帮助观众安排两小时以上的连续观看。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 class="sec-title" id="faq-title">关于看片永不迷路的常见问题</h2>
+        <p>点击问题即可展开查看回答。若仍有疑问，可以在下方行动区提交你的选片困扰，编辑团队会在每周更新中统一回应。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看片永不迷路主要提供什么内容？<span class="sign">+</span></button>
+          <div class="faq-a">本站围绕「高效找到想看的作品」这一目标组织内容：找片指南负责提供方法，主题片单负责提供可直接使用的候选清单，观看法则与观看避坑负责减少中途放弃，本周更新则帮助你及时了解片单变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该如何开始使用？<span class="sign">+</span></button>
+          <div class="faq-a">建议先从找片指南里的情绪与时长两条原则入手，再用主题片单的标签做一次粗筛，候选控制在五部以内。选定后可以收藏条目，作为后续找片的个人参考库。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单内容多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a">主题片单每周三集中整理一次，热门片单会根据观众反馈与播出动态随时补充。遇到分级或版本信息调整，会在本周更新区块中明确说明变更内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单能保证一定好看吗？<span class="sign">+</span></button>
+          <div class="faq-a">任何片单都无法替代个人偏好。我们做的是把信息补全、把筛选项前置，让你更快做出判断。真正意义上的看片永不迷路，来自你对自身口味边界的清晰认识。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的选片困扰？<span class="sign">+</span></button>
+          <div class="faq-a">点击页面下方的「提交选片困扰」按钮，填写场景与时间条件即可。我们会挑选高频问题，整理成新的片单或方法条目，并在每周更新中回应用户提出的典型情况。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">把你的观片清单交给我们整理</h2>
+          <p>告诉我们你这一周的空闲时间、想被怎样的情绪接住，以及不能接受的内容元素。看片永不迷路会把它整理成一份可以直接执行的候选清单，让找片这件事不再消耗你的耐心。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit">提交选片困扰</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <h4>看片永不迷路</h4>
+        <p>一个专注影视观看导航与片单推荐的中文站点。我们相信，好的找片方式比更多的推荐更能节省时间。在这里，看片永不迷路不只是一句口号，而是一套可以练习的习惯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#guide">找片指南</a></li>
+          <li><a href="#lists">主题片单</a></li>
+          <li><a href="#method">观看法则</a></li>
+          <li><a href="#weekly">本周更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#lists">放松解压</a></li>
+          <li><a href="#lists">治愈日常</a></li>
+          <li><a href="#lists">悬疑推理</a></li>
+          <li><a href="#lists">家庭共看</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看提示</h4>
+        <ul>
+          <li><a href="#method">先核对分级信息</a></li>
+          <li><a href="#method">确认字幕与语言版本</a></li>
+          <li><a href="#faq">查看常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 看片永不迷路 · 内容为编辑整理，仅用于选片参考</span>
+      <span>本站不提供任何影片播放服务</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <div class="author">
+      <p><b>姓名：</b><span id="aName"></span></p>
+      <p><b>身份：</b><span id="aRole"></span></p>
+      <p><b>简介：</b><span id="aNote"></span></p>
+      <p style="color:var(--muted);font-size:.85rem;margin-bottom:0">以上信息为站内编辑资料，用于说明条目的整理背景。</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="submitTitle">提交选片困扰</h3>
+    <p>留下你本周的空闲时间与情绪需求，编辑会挑选典型情况整理成片单，并在本周更新中回应。</p>
+    <form id="submitForm">
+      <label for="sTime" style="display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem">可用时间</label>
+      <select id="sTime" style="width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;margin-bottom:.9rem;background:var(--surface);color:var(--ink)">
+        <option>30 分钟以内碎片时间</option>
+        <option>1 小时左右</option>
+        <option>2 小时以上整块时间</option>
+        <option>周末长期追看</option>
+      </select>
+      <label for="sMood" style="display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem">想要的情绪</label>
+      <select id="sMood" style="width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;margin-bottom:.9rem;background:var(--surface);color:var(--ink)">
+        <option>放松解压</option>
+        <option>治愈日常</option>
+        <option>悬疑推理</option>
+        <option>家庭共看</option>
+        <option>纪实观察</option>
+      </select>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 130, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', !!(current && a.getAttribute('href') === '#' + current.id));
+    });
+  }
+  window.addEventListener('scroll', function(){
+    highlight();
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 片单筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#listGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var ok = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterNote.textContent = currentFilter === 'all'
+      ? '当前展示全部 ' + cards.length + ' 组主题片单。'
+      : '已按「' + currentFilter + '」筛选，共 ' + shown + ' 组片单。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 搜索过滤 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = input.value.trim();
+    if(!q){
+      currentFilter = 'all';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true':'false'); });
+      applyFilter();
+      showToast('请输入片单关键词再搜索');
+      return;
+    }
+    var matched = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var ok = text.indexOf(q.toLowerCase()) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) matched++;
+    });
+    filterNote.textContent = '搜索「' + q + '」，命中 ' + matched + ' 组片单。';
+    showToast(matched > 0 ? '已为你筛选出 ' + matched + ' 组片单' : '暂无匹配片单，换个关键词试试');
+    if(matched > 0){
+      document.getElementById('lists').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('pickList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-like-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n -= 1;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');
+        n += 1;
+        showToast('感谢点赞，已记录你的选择');
+      }
+      likeBtn.setAttribute('data-like-count', n);
+      span.textContent = n;
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var on = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !on);
+      saveBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入个人收藏');
+      return;
+    }
+    var authorBtn = e.target.closest('.author-btn');
+    if(authorBtn){
+      document.getElementById('aName').textContent = authorBtn.getAttribute('data-author');
+      document.getElementById('aRole').textContent = authorBtn.getAttribute('data-role');
+      document.getElementById('aNote').textContent = authorBtn.getAttribute('data-note');
+      openModal(document.getElementById('authorModal'));
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 弹窗 */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  function openModal(m){ m.classList.add('show'); var f = m.querySelector('button, select, input'); if(f) f.focus(); }
+  function closeModal(m){ m.classList.remove('show'); }
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      modals.forEach(function(m){ if(m.classList.contains('show')) closeModal(m); });
+    }
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(document.getElementById('submitModal'));
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('sTime').value;
+    var m = document.getElementById('sMood').value;
+    closeModal(document.getElementById('submitModal'));
+    showToast('已收到：' + t + ' · ' + m + '，编辑会尽快整理');
+    e.target.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制，可直接分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  highlight();
+})();
+</script>
+</body>
+</html>
